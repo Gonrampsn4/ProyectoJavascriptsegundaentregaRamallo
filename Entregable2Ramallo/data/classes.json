@@ -1,0 +1,120 @@
+[
+  {
+    "id": "c1",
+    "name": "HIIT Express",
+    "category": "cardio",
+    "durationMin": 30,
+    "level": "Intermedio",
+    "price": 250,
+    "schedule": [
+      {
+        "day": "Lunes",
+        "time": "19:00"
+      },
+      {
+        "day": "Miércoles",
+        "time": "19:00"
+      }
+    ]
+  },
+  {
+    "id": "c2",
+    "name": "Spinning Power",
+    "category": "cardio",
+    "durationMin": 45,
+    "level": "Todos",
+    "price": 280,
+    "schedule": [
+      {
+        "day": "Martes",
+        "time": "20:00"
+      },
+      {
+        "day": "Jueves",
+        "time": "20:00"
+      }
+    ]
+  },
+  {
+    "id": "c3",
+    "name": "Fuerza Total",
+    "category": "fuerza",
+    "durationMin": 50,
+    "level": "Avanzado",
+    "price": 300,
+    "schedule": [
+      {
+        "day": "Viernes",
+        "time": "20:00"
+      }
+    ]
+  },
+  {
+    "id": "c4",
+    "name": "Calistenia Base",
+    "category": "fuerza",
+    "durationMin": 55,
+    "level": "Intermedio",
+    "price": 290,
+    "schedule": [
+      {
+        "day": "Miércoles",
+        "time": "18:30"
+      },
+      {
+        "day": "Sábado",
+        "time": "11:00"
+      }
+    ]
+  },
+  {
+    "id": "c5",
+    "name": "Yoga Flow",
+    "category": "mind",
+    "durationMin": 45,
+    "level": "Todos",
+    "price": 220,
+    "schedule": [
+      {
+        "day": "Martes",
+        "time": "18:00"
+      },
+      {
+        "day": "Jueves",
+        "time": "18:00"
+      }
+    ]
+  },
+  {
+    "id": "c6",
+    "name": "Pilates Core",
+    "category": "flexibilidad",
+    "durationMin": 50,
+    "level": "Todos",
+    "price": 240,
+    "schedule": [
+      {
+        "day": "Lunes",
+        "time": "08:00"
+      },
+      {
+        "day": "Viernes",
+        "time": "08:00"
+      }
+    ]
+  },
+  {
+    "id": "c7",
+    "name": "Movilidad + Stretch",
+    "category": "flexibilidad",
+    "durationMin": 40,
+    "level": "Todos",
+    "price": 200,
+    "schedule": [
+      {
+        "day": "Sábado",
+        "time": "10:30"
+      }
+    ]
+  }
+]

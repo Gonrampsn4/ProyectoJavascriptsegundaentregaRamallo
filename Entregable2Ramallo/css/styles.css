@@ -1,0 +1,103 @@
+/* GymFlow - estilos propios (además de Bootstrap) */
+
+:root{
+  --shadow-soft: 0 10px 30px rgba(0,0,0,.08);
+}
+
+.card.shadow-sm{
+  box-shadow: var(--shadow-soft) !important;
+  border: 1px solid rgba(0,0,0,.06);
+}
+
+.toast-like{
+  display: none;
+  position: sticky;
+  top: 74px; /* debajo del navbar */
+  z-index: 1000;
+  margin-bottom: 1rem;
+  padding: .75rem 1rem;
+  border-radius: .75rem;
+  border: 1px solid rgba(0,0,0,.08);
+  background: #fff;
+  box-shadow: var(--shadow-soft);
+}
+
+.toast-like.show{ display: block; }
+.toast-like.success{ border-left: 6px solid #198754; }
+.toast-like.error{ border-left: 6px solid #dc3545; }
+.toast-like.info{ border-left: 6px solid #0d6efd; }
+
+.badge code{
+  color: inherit;
+}
+
+.gym-card{
+  border: 1px solid rgba(0,0,0,.08);
+  border-radius: 1rem;
+  padding: 1rem;
+  background: #fff;
+}
+
+.gym-card h4{
+  font-size: 1rem;
+  margin-bottom: .25rem;
+}
+
+.gym-card .meta{
+  font-size: .875rem;
+  color: #6c757d;
+}
+
+.icon-dot{
+  display:inline-block;
+  width: .5rem;
+  height: .5rem;
+  border-radius: 999px;
+  background: currentColor;
+  margin-right: .5rem;
+  transform: translateY(-1px);
+}
+
+.day-col{
+  border: 1px dashed rgba(0,0,0,.15);
+  border-radius: 1rem;
+  padding: .75rem;
+  background: rgba(255,255,255,.65);
+}
+
+.day-col h5{
+  font-size: .95rem;
+  margin-bottom: .5rem;
+}
+
+.exercise-pill{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap: .75rem;
+  padding: .5rem .75rem;
+  border-radius: .75rem;
+  border: 1px solid rgba(0,0,0,.08);
+  background: #fff;
+  margin-bottom: .5rem;
+}
+
+.exercise-pill .title{
+  font-weight: 600;
+}
+
+.exercise-pill .sub{
+  font-size: .85rem;
+  color: #6c757d;
+}
+
+.btn-icon{
+  border: 0;
+  background: transparent;
+  color: #dc3545;
+  font-weight: 700;
+}
+
+.btn-icon:hover{
+  text-decoration: underline;
+}
